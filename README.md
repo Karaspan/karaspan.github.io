@@ -1,19 +1,27 @@
 # karaspan.github.io
 
-The portfolio site of Kara Wood, fractional CMO and strategist: healthcare and longevity marketing, capital-markets communications, grant strategy for mining and critical minerals, and AI-driven marketing.
+The portfolio site of Kara Wood, fractional CMO and strategist: healthcare and longevity marketing, mining and critical minerals communications and grant strategy, and AI marketing.
 
-## What is here
+**Live site:** [karaspan.github.io](https://karaspan.github.io)
 
-- `index.html`: a single self-contained page with no build step, no scripts and no external files. Styles are inline. It works on phones and desktops.
-- SEO title and description, Open Graph and Twitter tags, a canonical link, and Person schema in JSON-LD with links to LinkedIn, Kara Wood & Co., GitHub and the Tormont 50 bio.
+## Related
 
-## Publishing on GitHub Pages
+- [GitHub profile](https://github.com/Karaspan)
+- [AI Marketing Toolkit](https://github.com/Karaspan/ai-marketing-toolkit): how I run marketing with a team of AI assistants
+- [Longevity Marketing Playbook](https://github.com/Karaspan/longevity-marketing-playbook): how clinics market and sell longevity programs
+- [Kara Wood & Co.](https://karawoodandco.com) and [LinkedIn](https://www.linkedin.com/in/karamariewood)
 
-1. Create a public repository named exactly `karaspan.github.io` under the Karaspan account.
-2. Upload `index.html` and this README to the main branch.
-3. In the repository's Settings, open Pages and set the source to "Deploy from a branch", branch `main`, folder `/ (root)`.
-4. After a minute or two the site is live at [karaspan.github.io](https://karaspan.github.io).
-5. Optional: add the site to Google Search Console as a new property so it is indexed sooner.
+## What is in this repository
+
+| File | Purpose |
+| :--- | :--- |
+| `index.html` | The whole site: one self-contained page with inline styles, no build step and no scripts beyond the structured data |
+| `og-image.png` | The 1200 × 630 share image used by LinkedIn, Facebook and X |
+| `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` | Browser and home-screen icons |
+| `robots.txt`, `sitemap.xml` | Guidance for search engines |
+| `.nojekyll` | Tells GitHub Pages to serve the files as they are |
+
+The page includes a title and meta description, Open Graph and Twitter tags with the share image, a canonical link, and Person schema in JSON-LD with links to LinkedIn, GitHub, Kara Wood & Co. and the Tormont 50 bio. It works on phones and desktops and is written to meet common accessibility checks: one H1, ordered headings, a skip link, visible focus states and text contrast above WCAG AA.
 
 ## Style
 
